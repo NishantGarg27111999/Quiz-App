@@ -12,6 +12,11 @@ body{
     
 }
 
+#container img{
+    max-width:100%;
+    height: auto;
+}
+
 #container{
     /* height: 100%; */
     display: flex;
